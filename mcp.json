@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "plurel-pay": {
+      "type": "http",
+      "url": "https://plurelpay.com/mcp",
+      "headers": {
+        "Authorization": "Bearer ${PLUREL_SECRET_KEY}"
+      }
+    }
+  }
+}

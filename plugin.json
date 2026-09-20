@@ -1,0 +1,22 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "plurel-pay",
+  "version": "1.0.0",
+  "description": "Plurel Pay plugin for Cursor: remote merchant MCP, sandbox-first checkout, and integration skills.",
+  "author": {
+    "name": "Plurel",
+    "email": "contact@plurelinc.com"
+  },
+  "homepage": "https://plurelpay.com/docs/mcp",
+  "repository": "https://github.com/plurel-company/plurel-pay-cursor-plugin",
+  "license": "MIT",
+  "keywords": [
+    "plurel",
+    "plurel-pay",
+    "payments",
+    "mcp"
+  ],
+  "logo": "assets/logo.svg",
+  "skills": "./skills",
+  "mcpServers": "./mcp.json"
+}

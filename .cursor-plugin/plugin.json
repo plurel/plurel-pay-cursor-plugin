@@ -1,0 +1,38 @@
+{
+  "name": "plurel-pay",
+  "version": "1.0.0",
+  "description": "Plurel Pay plugin for Cursor: remote merchant MCP, sandbox-first checkout, and integration skills.",
+  "author": {
+    "name": "Plurel",
+    "email": "contact@plurelinc.com"
+  },
+  "homepage": "https://plurelpay.com/docs/mcp",
+  "repository": "https://github.com/plurel-company/plurel-pay-cursor-plugin",
+  "license": "MIT",
+  "keywords": [
+    "plurel",
+    "plurel-pay",
+    "payments",
+    "split-pay",
+    "checkout",
+    "mcp",
+    "webhooks",
+    "sandbox"
+  ],
+  "logo": "assets/logo.svg",
+  "skills": "skills",
+  "rules": "rules",
+  "commands": "commands",
+  "mcpServers": "mcp.json",
+  "variables": {
+    "type": "object",
+    "properties": {
+      "PLUREL_SECRET_KEY": {
+        "type": "string",
+        "title": "Plurel Pay secret key",
+        "description": "Sandbox secret key from Developers (plurel_sk_test_…). Never use a signing secret or webhook secret here."
+      }
+    },
+    "required": ["PLUREL_SECRET_KEY"]
+  }
+}

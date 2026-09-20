@@ -1,0 +1,21 @@
+---
+description: Plurel Pay sandbox-first integration and MCP safety rules
+alwaysApply: true
+---
+
+# Plurel Pay
+
+Brand is **Plurel Pay**. Use a sandbox secret key (`plurel_sk_test_…`) for agent work.
+
+## Never
+
+- Put signing secrets (`plurel_sign_…`) or webhook secrets in MCP config, tool arguments, commits, or chat.
+- Return API keys, signing secrets, payments-partner secrets, or `group_access_token` / `access=` URLs in tool output or summaries.
+- Run live mutating tools unless the user explicitly asks and `confirm_live: true` is set.
+
+## Prefer
+
+- Remote MCP at `https://plurelpay.com/mcp` with `Authorization: Bearer ${PLUREL_SECRET_KEY}`.
+- `credentials.verify` before creating sessions or registering webhooks.
+- Cart HMAC via `@plurel/sdk` or the merchant `/api/cart/sign` path. Call `cart.sign_guidance` instead of asking the user to paste a signing secret.
+- Webhook secrets from the merchant dashboard or REST. MCP `webhooks.register` requires the caller-supplied secret and never echoes it.
