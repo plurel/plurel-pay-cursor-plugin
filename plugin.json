@@ -8,7 +8,7 @@
     "email": "contact@plurelinc.com"
   },
   "homepage": "https://plurelpay.com/docs/mcp",
-  "repository": "https://github.com/plurel-company/plurel-pay-cursor-plugin",
+  "repository": "https://github.com/plurel/plurel-pay-cursor-plugin",
   "license": "MIT",
   "keywords": [
     "plurel",
